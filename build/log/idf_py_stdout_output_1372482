@@ -1,0 +1,48 @@
+-- Existing sdkconfig '/home/guest/esp32-oficial/sdkconfig' renamed to '/home/guest/esp32-oficial/sdkconfig.old'.
+-- Found Git: /usr/bin/git (found version "2.39.5") 
+-- The C compiler identification is GNU 13.2.0
+-- The CXX compiler identification is GNU 13.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /home/guest/.espressif/tools/xtensa-esp-elf/esp-13.2.0_20230928/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /home/guest/.espressif/tools/xtensa-esp-elf/esp-13.2.0_20230928/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /home/guest/.espressif/tools/xtensa-esp-elf/esp-13.2.0_20230928/xtensa-esp-elf/bin/xtensa-esp32-elf-g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32
+-- Project sdkconfig file /home/guest/esp32-oficial/sdkconfig
+Loading defaults file /home/guest/esp32-oficial/sdkconfig.defaults...
+-- Compiler supported targets: xtensa-esp-elf
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Check size of time_t
+-- Check size of time_t - done
+-- Found Python3: /home/guest/.espressif/python_env/idf5.2_py3.11_env/bin/python (found version "3.11.2") found components: Interpreter 
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS - Success
+-- App "esp32-ata-fase1" version: 1
+-- Adding linker script /home/guest/esp32-oficial/build/esp-idf/esp_system/ld/memory.ld
+-- Adding linker script /home/guest/esp-idf-v5/components/esp_system/ld/esp32/sections.ld.in
+-- Adding linker script /home/guest/esp-idf-v5/components/esp_rom/esp32/ld/esp32.rom.ld
+-- Adding linker script /home/guest/esp-idf-v5/components/esp_rom/esp32/ld/esp32.rom.api.ld
+-- Adding linker script /home/guest/esp-idf-v5/components/esp_rom/esp32/ld/esp32.rom.libgcc.ld
+-- Adding linker script /home/guest/esp-idf-v5/components/esp_rom/esp32/ld/esp32.rom.newlib-data.ld
+-- Adding linker script /home/guest/esp-idf-v5/components/esp_rom/esp32/ld/esp32.rom.syscalls.ld
+-- Adding linker script /home/guest/esp-idf-v5/components/esp_rom/esp32/ld/esp32.rom.newlib-funcs.ld
+-- Adding linker script /home/guest/esp-idf-v5/components/soc/esp32/ld/esp32.peripherals.ld
+-- Components: app_trace app_update bootloader bootloader_support bt cmock console cxx driver efuse esp-tls esp_adc esp_app_format esp_bootloader_format esp_coex esp_common esp_eth esp_event esp_gdbstub esp_hid esp_http_client esp_http_server esp_https_ota esp_https_server esp_hw_support esp_lcd esp_local_ctrl esp_mm esp_netif esp_netif_stack esp_partition esp_phy esp_pm esp_psram esp_ringbuf esp_rom esp_system esp_timer esp_wifi espcoredump esptool_py fatfs freertos hal heap http_parser idf_test ieee802154 json log lwip main mbedtls mqtt newlib nvs_flash nvs_sec_provider openthread partition_table perfmon protobuf-c protocomm pthread sdmmc soc spi_flash spiffs tcp_transport ulp unity usb vfs wear_levelling wifi_provisioning wpa_supplicant xtensa
+-- Component paths: /home/guest/esp-idf-v5/components/app_trace /home/guest/esp-idf-v5/components/app_update /home/guest/esp-idf-v5/components/bootloader /home/guest/esp-idf-v5/components/bootloader_support /home/guest/esp-idf-v5/components/bt /home/guest/esp-idf-v5/components/cmock /home/guest/esp-idf-v5/components/console /home/guest/esp-idf-v5/components/cxx /home/guest/esp-idf-v5/components/driver /home/guest/esp-idf-v5/components/efuse /home/guest/esp-idf-v5/components/esp-tls /home/guest/esp-idf-v5/components/esp_adc /home/guest/esp-idf-v5/components/esp_app_format /home/guest/esp-idf-v5/components/esp_bootloader_format /home/guest/esp-idf-v5/components/esp_coex /home/guest/esp-idf-v5/components/esp_common /home/guest/esp-idf-v5/components/esp_eth /home/guest/esp-idf-v5/components/esp_event /home/guest/esp-idf-v5/components/esp_gdbstub /home/guest/esp-idf-v5/components/esp_hid /home/guest/esp-idf-v5/components/esp_http_client /home/guest/esp-idf-v5/components/esp_http_server /home/guest/esp-idf-v5/components/esp_https_ota /home/guest/esp-idf-v5/components/esp_https_server /home/guest/esp-idf-v5/components/esp_hw_support /home/guest/esp-idf-v5/components/esp_lcd /home/guest/esp-idf-v5/components/esp_local_ctrl /home/guest/esp-idf-v5/components/esp_mm /home/guest/esp-idf-v5/components/esp_netif /home/guest/esp-idf-v5/components/esp_netif_stack /home/guest/esp-idf-v5/components/esp_partition /home/guest/esp-idf-v5/components/esp_phy /home/guest/esp-idf-v5/components/esp_pm /home/guest/esp-idf-v5/components/esp_psram /home/guest/esp-idf-v5/components/esp_ringbuf /home/guest/esp-idf-v5/components/esp_rom /home/guest/esp-idf-v5/components/esp_system /home/guest/esp-idf-v5/components/esp_timer /home/guest/esp-idf-v5/components/esp_wifi /home/guest/esp-idf-v5/components/espcoredump /home/guest/esp-idf-v5/components/esptool_py /home/guest/esp-idf-v5/components/fatfs /home/guest/esp-idf-v5/components/freertos /home/guest/esp-idf-v5/components/hal /home/guest/esp-idf-v5/components/heap /home/guest/esp-idf-v5/components/http_parser /home/guest/esp-idf-v5/components/idf_test /home/guest/esp-idf-v5/components/ieee802154 /home/guest/esp-idf-v5/components/json /home/guest/esp-idf-v5/components/log /home/guest/esp-idf-v5/components/lwip /home/guest/esp32-oficial/main /home/guest/esp-idf-v5/components/mbedtls /home/guest/esp-idf-v5/components/mqtt /home/guest/esp-idf-v5/components/newlib /home/guest/esp-idf-v5/components/nvs_flash /home/guest/esp-idf-v5/components/nvs_sec_provider /home/guest/esp-idf-v5/components/openthread /home/guest/esp-idf-v5/components/partition_table /home/guest/esp-idf-v5/components/perfmon /home/guest/esp-idf-v5/components/protobuf-c /home/guest/esp-idf-v5/components/protocomm /home/guest/esp-idf-v5/components/pthread /home/guest/esp-idf-v5/components/sdmmc /home/guest/esp-idf-v5/components/soc /home/guest/esp-idf-v5/components/spi_flash /home/guest/esp-idf-v5/components/spiffs /home/guest/esp-idf-v5/components/tcp_transport /home/guest/esp-idf-v5/components/ulp /home/guest/esp-idf-v5/components/unity /home/guest/esp-idf-v5/components/usb /home/guest/esp-idf-v5/components/vfs /home/guest/esp-idf-v5/components/wear_levelling /home/guest/esp-idf-v5/components/wifi_provisioning /home/guest/esp-idf-v5/components/wpa_supplicant /home/guest/esp-idf-v5/components/xtensa
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/guest/esp32-oficial/build

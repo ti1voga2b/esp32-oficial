@@ -1,0 +1,20 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "app_config.c"
+        "wifi_manager.c"
+        "sip_client.c"
+        "audio_pipeline.c"
+        "g711_codec.c"
+    INCLUDE_DIRS "."
+    REQUIRES
+        nvs_flash
+        esp_wifi
+        esp_netif
+        esp_event
+        esp_http_server
+        lwip
+        driver
+        mbedtls
+        esp_timer
+)
